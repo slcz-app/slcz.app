@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于与联系 · 顺理成章｜医防融合工作台（slcz.app）</title>
+  <meta name="description" content="关于顺理成章 · 医防融合工作台（slcz.app）：面向医疗机构的传染病与公共卫生监测标准速查平台。">
+  <link rel="canonical" href="https://slcz.app/about.html">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="关于与联系 · 顺理成章｜医防融合工作台">
+  <meta property="og:description" content="面向医疗机构的传染病与公卫监测标准速查工具站（slcz.app）。">
+  <meta property="og:url" content="https://slcz.app/about.html">
+  <meta property="og:image" content="https://slcz.app/assets/avatar.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-hover: #0d9488;
+      --primary-soft: #f0fdfa;
+      --primary-border: #99f6e4;
+
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-muted: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+
+      --green-soft: #f0fdf4;
+      --green-border: #bbf7d0;
+
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.14);
+
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button { font-family: inherit; }
+
+    /* Header */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: #0f172a;
+      color: #f8fafc;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: var(--shadow-md);
+    }
+
+    .header-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      object-fit: contain;
+      padding: 2px;
+      background: #ffffff;
+      border: 1.5px solid rgba(45, 212, 191, 0.6);
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .domain-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: #99f6e4;
+      background: rgba(20, 184, 166, 0.16);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+      padding: 1px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .btn-ghost {
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 24px 20px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .card-body {
+      padding: 24px 26px;
+    }
+
+    /* Hero / Author Card */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 248px minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .avatar-frame {
+      width: 248px;
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 16px;
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      padding: 10px;
+      box-shadow: var(--shadow-md);
+      margin: 0 auto;
+    }
+
+    .avatar-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      border-radius: 10px;
+    }
+
+    .author-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .author-name {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      color: var(--text);
+    }
+
+    .role-pill {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #0f766e;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+
+    .site-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--surface-muted);
+      border: 1px solid var(--border-strong);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .hero-intro {
+      margin: 0 0 18px;
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    .contact-panel {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--surface-muted);
+      border: 1px solid var(--border-strong);
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .contact-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .contact-email {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      word-break: break-all;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.14s, border-color 0.14s;
+    }
+
+    .btn:hover {
+      background: #e2e8f0;
+      border-color: #94a3b8;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    /* Sections */
+    .section-head {
+      padding: 14px 26px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-muted);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .section-sub {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .feature-box {
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+    }
+
+    .feature-box h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #0f766e;
+    }
+
+    .feature-box p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* Roadmap Matrix */
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+
+    .module-item {
+      padding: 15px 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--surface-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .module-item.live {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      transition: transform 0.14s, box-shadow 0.14s;
+    }
+
+    .module-item.live:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .module-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .module-name {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .status-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .status-live {
+      background: #16a34a;
+      color: #ffffff;
+    }
+
+    .status-plan {
+      background: #e2e8f0;
+      color: #475569;
+    }
+
+    .module-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .module-path {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      margin-top: auto;
+    }
+
+    /* Disclaimer */
+    .disclaimer-box {
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      font-size: 13.5px;
+      color: #78350f;
+    }
+
+    .disclaimer-box ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      background: #e2e8f0;
+      color: #334155;
+      font-size: 12.5px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px 16px;
+    }
+
+    .site-footer a {
+      color: #0f766e;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .site-footer a:hover { text-decoration: underline; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s, transform 0.18s;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 780px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .author-meta {
+        justify-content: center;
+      }
+      .contact-panel {
+        justify-content: center;
+        text-align: center;
+      }
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+      .card-body, .section-head {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/avatar.jpg" alt="顺理成章头像" class="brand-avatar">
+        <div>
+          <div class="brand-title">
+            顺理成章 · 医防融合工作台
+            <span class="domain-badge">slcz.app</span>
+          </div>
+          <div class="brand-sub">关于作者 · 交流合作 · 医防融合工具矩阵</div>
+        </div>
+      </a>
+      <a href="index.html" class="btn-ghost">← 返回传染病速查</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 作者与个人 IP 卡片 -->
+    <article class="card">
+      <div class="card-body">
+        <div class="hero-grid">
+          <div class="avatar-frame">
+            <img src="assets/avatar.jpg" alt="顺理成章个人形象插画">
+          </div>
+          <div>
+            <div class="author-meta">
+              <h1 class="author-name">顺理成章</h1>
+              <span class="site-pill">slcz.app</span>
+            </div>
+            <p class="hero-intro">
+              立足医疗机构临床与公共卫生一线，紧扣国家<strong>“医防协同、医防融合”</strong>政策方向，致力于把繁杂的传染病诊断标准与公卫监测规范，转化为一线医务人员<strong>“一眼看懂、勾选即判、少踩误报漏报坑”</strong>的实用数字工具。循证合规，让医防协同顺理成章。
+            </p>
+            <div class="contact-panel">
+              <div class="contact-info">
+                <span class="contact-label">标准纠错 / 病种建议 / 行业交流邮箱</span>
+                <span class="contact-email" id="emailText">41250668@qq.com</span>
+              </div>
+              <div class="contact-actions">
+                <a class="btn btn-primary" href="mailto:41250668@qq.com?subject=【slcz.app】关于传染病报告标准工具的交流与建议">发送邮件</a>
+                <button class="btn" id="btnCopyEmail" type="button">复制邮箱</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 工具核心价值 -->
+    <article class="card">
+      <div class="section-head">
+        <h2 class="section-title">为什么做这个工具？</h2>
+        <span class="section-sub">源自一线审卡痛点，服务各级医疗机构同行</span>
+      </div>
+      <div class="card-body">
+        <div class="feature-grid">
+          <div class="feature-box">
+            <h3>50 张高频/重点病种速查卡</h3>
+            <p>完整覆盖甲、乙、丙类及 15 种非法定重点监测传染病，集中整理“疑似、临床诊断、确诊、病原携带者”的报卡红绿灯与高频避坑点。</p>
+          </div>
+          <div class="feature-box">
+            <h3>交互式勾选判定器</h3>
+            <p>不必在十几页 WS 法规原文里逐字翻找，勾选现有流行病学史、临床表现与检验结果，即时给出分类建议与处置提醒。</p>
+          </div>
+          <div class="feature-box">
+            <h3>零隐私采集 · 支持离线保存</h3>
+            <p>纯静态网页架构，所有判定逻辑均在您的浏览器本地完成，不上传任何患者信息，不设账号追踪，也方便内网电脑离线保存。</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 未来扩展矩阵 -->
+    <article class="card">
+      <div class="section-head">
+        <h2 class="section-title">医防融合工具矩阵（规划中）</h2>
+        <span class="section-sub">逐步沉淀医疗机构公共卫生科全业务速查库</span>
+      </div>
+      <div class="card-body">
+        <div class="module-grid">
+          <a class="module-item live" href="index.html">
+            <div class="module-top">
+              <span class="module-name">传染病报告标准速查</span>
+              <span class="status-tag status-live">已上线</span>
+            </div>
+            <p class="module-desc">50 张速查卡，含拼音检索、交互判定器、白话对照与避坑清单。</p>
+            <span class="module-path">slcz.app/</span>
+          </a>
+          <div class="module-item">
+            <div class="module-top">
+              <span class="module-name">食源性疾病监测速查</span>
+              <span class="status-tag status-plan">规划中</span>
+            </div>
+            <p class="module-desc">病例定义、可疑暴露食物采集与食源性暴发识别要点。</p>
+            <span class="module-path">modules/food/</span>
+          </div>
+          <div class="module-item">
+            <div class="module-top">
+              <span class="module-name">死因监测与死因链指南</span>
+              <span class="status-tag status-plan">规划中</span>
+            </div>
+            <p class="module-desc">死亡医学证明书规范填写、根本死因逻辑校验与常见错误。</p>
+            <span class="module-path">modules/death/</span>
+          </div>
+          <div class="module-item">
+            <div class="module-top">
+              <span class="module-name">慢病 / 肿瘤 / 心脑血管事件</span>
+              <span class="status-tag status-plan">规划中</span>
+            </div>
+            <p class="module-desc">报告范围、发病日期判定、重复报卡查重与 ICD 编码提醒。</p>
+            <span class="module-path">modules/ncd/</span>
+          </div>
+          <div class="module-item">
+            <div class="module-top">
+              <span class="module-name">预防接种与母婴阻断流程</span>
+              <span class="status-tag status-plan">规划中</span>
+            </div>
+            <p class="module-desc">产科乙肝/梅毒/艾滋母婴阻断关键节点与免疫规划衔接。</p>
+            <span class="module-path">modules/imm/</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 合规与免责声明 -->
+    <article class="card">
+      <div class="section-head">
+        <h2 class="section-title">公开使用与合规免责声明</h2>
+        <span class="section-sub">欢迎同行指正与交流</span>
+      </div>
+      <div class="card-body">
+        <div class="disclaimer-box">
+          <strong>请在使用与传播前知悉：</strong>
+          <ul>
+            <li>本站为个人专业经验整理的公益性行业速查工具，<strong>不代表任何政府部门、疾控机构或具体医疗机构的官方立场</strong>。</li>
+            <li>工具内容仅作临床与公共卫生人员日常学习与辅助速查参考，<strong>不替代执业医师临床诊断与国家正式法规文件</strong>。实际网络直报请以最新版《传染病防治法》《传染病信息报告管理规范》、国家 WS 系列诊断标准及属地疾控中心审核口径为准。</li>
+            <li>本站为纯静态页面，<strong>不采集、不存储、不传输任何患者身份或诊疗隐私数据</strong>；请勿在公开渠道讨论或邮件发送可识别患者身份的信息。</li>
+            <li>如发现某病种标准已更新、条目表述存在疏漏，或希望补充新的监测模块，欢迎发送邮件至 <strong>41250668@qq.com</strong> 反馈交流。</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <footer class="site-footer">
+      <span>© 2026 顺理成章 · <strong>slcz.app</strong> · 医防融合工作台</span>
+      <span>
+        <a href="index.html">传染病报告标准速查</a>
+        &nbsp;·&nbsp;
+        <a href="mailto:41250668@qq.com">41250668@qq.com</a>
+      </span>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const toastEl = document.getElementById("toast");
+    let toastTimer = null;
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("已复制邮箱：41250668@qq.com");
+      } catch {
+        showToast("复制失败，请手动选中复制");
+      }
+      document.body.removeChild(ta);
+    }
+
+    document.getElementById("btnCopyEmail").addEventListener("click", () => {
+      const email = "41250668@qq.com";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => {
+          showToast("已复制邮箱：" + email);
+        }).catch(() => fallbackCopy(email));
+      } else {
+        fallbackCopy(email);
+      }
+    });
+  </script>
+</body>
+</html>
